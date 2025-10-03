@@ -1,11 +1,17 @@
 public class Main {
     public static void main(String[] args) {
-        ZooManagement zoo = new ZooManagement();
+        Animal lion = new Animal("Félidés", "Lion", 5, true);
 
-        zoo.afficherInfos();
+        Zoo myZoo = new Zoo("MyZoo", "Tunis", 20);
 
-        zoo.saisirInfos();
+        myZoo.getAnimals()[0] = lion;
 
-        zoo.afficherInfos();
+        myZoo.displayZoo();
+
+        System.out.println(myZoo); // affiche l'objet Zoo, pas lisible directement
+        System.out.println(lion);  // affiche l'objet Animal, pas lisible directement
+
+        System.out.println("Via toString(): " + myZoo);
+        System.out.println("Via toString(): " + lion);
     }
 }
